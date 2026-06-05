@@ -1,0 +1,74 @@
+/* Main Background */
+
+.main {
+    background-color: #0E1117;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"] {
+    background-color: #161B22;
+}
+
+/* Titles */
+
+h1,h2,h3 {
+    color: white;
+}
+
+/* Buttons */
+
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    height: 50px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Text Inputs */
+
+.stTextInput input {
+    border-radius: 10px;
+}
+
+/* Metrics */
+
+[data-testid="metric-container"] {
+    background-color: #1F2937;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Dataframe */
+
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+}
+
+/* Success Box */
+
+.stSuccess {
+    border-radius: 10px;
+}
+
+/* Info Box */
+
+.stInfo {
+    border-radius: 10px;
+}
+
+/* Progress Bar */
+
+.stProgress > div > div {
+    border-radius: 10px;
+}
+
+/* Cards */
+
+.custom-card {
+    background: #1F2937;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
